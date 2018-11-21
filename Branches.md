@@ -9,7 +9,8 @@ E.g.:
 
 - Fixes, bugs or similar: "fix_{shortdescription}"
 
-*** E.g.:
+*** 
+E.g.:
 
       a) fix_getemailforyahooaccount
 
