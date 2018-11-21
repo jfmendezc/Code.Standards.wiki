@@ -1,13 +1,15 @@
 For the name of the branches:
 
- New features: "feature_{shortdescription}"
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E.g.:
+- New features: "feature_{shortdescription}"
+
+E.g.:
        a) feature_errormessagesinlogin
        b) feature_implementmodalview
        c) feature_managepassword
 
- Fixes, bugs or similar: "fix_{shortdescription}"
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E.g.:
+- Fixes, bugs or similar: "fix_{shortdescription}"
+
+E.g.:
       a) fix_getemailforyahooaccount
       b) fix_logoutforsso
       c) fix_loginresponsive
