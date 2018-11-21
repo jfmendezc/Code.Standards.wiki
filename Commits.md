@@ -2,9 +2,10 @@ Commits serve us not only to upload our code, they are a reference to added func
 
 We must be clear in the commit message when creating it. This makes it easier to track changes even long after they have been made.
 
-Correct: 
+**Correct:** 
 
 [[https://raw.githubusercontent.com/jfmendezc/code.standards/master/Images/Commits/correctcommits.png]]
 
-Incorrect:
+**Incorrect:**
+
 
