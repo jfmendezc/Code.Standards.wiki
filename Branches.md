@@ -9,7 +9,7 @@ For the name of the branches:
 
 - Fixes, bugs or similar: "fix_{shortdescription}"
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E.g.:
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E.g.:
 
       a) fix_getemailforyahooaccount
 
