@@ -9,9 +9,12 @@ E.g.:
 
 - Fixes, bugs or similar: "fix_{shortdescription}"
 
-E.g.:
+       E.g.:
+
       a) fix_getemailforyahooaccount
+
       b) fix_logoutforsso
+
       c) fix_loginresponsive
 
 The format of the name must be as specified in the examples:
