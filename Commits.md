@@ -4,10 +4,7 @@ We must be clear in the commit message when creating it. This makes it easier to
 
 Correct: 
 
-![](https://ibb.co/dmbGHA)
+[[https://raw.githubusercontent.com/jfmendezc/code.standards/master/Images/Commits/correctcommits.png]]
 
 Incorrect:
 
-![Incorrect](https://ibb.co/n4JcqV)
-
-![](https://www.google.com.mx/imgres?imgurl=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fcf%2FAngular_full_color_logo.svg%2F250px-Angular_full_color_logo.svg.png&imgrefurl=https%3A%2F%2Fes.wikipedia.org%2Fwiki%2FAngular_(framework)&docid=0Ow4TsoiCK0rLM&tbnid=e3Hi4Q4pfozoNM%3A&vet=10ahUKEwjr9pKglObeAhUOOawKHWj1DTUQMwg-KAEwAQ..i&w=250&h=250&bih=969&biw=1920&q=angular&ved=0ahUKEwjr9pKglObeAhUOOawKHWj1DTUQMwg-KAEwAQ&iact=mrc&uact=8)
