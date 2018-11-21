@@ -1,0 +1,18 @@
+For the name of the branches:
+
+* New features: "feature_{shortdescription}"
+   Ex:
+       a) feature_errormessagesinlogin
+       b) feature_implementmodalview
+       c) feature_managepassword
+
+* Fixes, bugs or similar: "fix_{shortdescription}"
+   Ex:
+      a) fix_getemailforyahooaccount
+      b) fix_logoutforsso
+      c) fix_loginresponsive
+
+The format of the name must be as specified in the examples:
+1. Lowercase
+2. Low script to separate the type of Branch and the description of its objective
+3. Description associated with the content / purpose of the branch
