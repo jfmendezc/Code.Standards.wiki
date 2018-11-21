@@ -19,5 +19,5 @@ E.g.:
 ***
 The format of the name must be as specified in the examples:
 1. Lowercase
-2. Low script to separate the type of Branch and the description of its objective
-3. Description associated with the content / purpose of the branch
+2. Low script to separate the type of branch and the description of its objective
+3. Description associated with the content/purpose of the branch
