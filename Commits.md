@@ -5,7 +5,7 @@ We must be clear in the commit message when creating it. This makes it easier to
 **Correct:** 
 
 [[https://raw.githubusercontent.com/jfmendezc/code.standards/master/Images/Commits/correctcommits.png]]
-
+***
 **Incorrect:**
 
 [[https://raw.githubusercontent.com/jfmendezc/code.standards/master/Images/Commits/incorrectcommits.png]]
