@@ -9,7 +9,6 @@ E.g.:
 
 - Fixes, bugs or similar: "fix_{shortdescription}"
 
-*** 
 E.g.:
 
       a) fix_getemailforyahooaccount
@@ -17,7 +16,7 @@ E.g.:
       b) fix_logoutforsso
 
       c) fix_loginresponsive
-
+***
 The format of the name must be as specified in the examples:
 1. Lowercase
 2. Low script to separate the type of Branch and the description of its objective
