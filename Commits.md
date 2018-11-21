@@ -4,8 +4,8 @@ We must be clear in the commit message when creating it. This makes it easier to
 
 Correct: 
 
-![](https://ibb.co/dmbGHA)
+![Correct](https://ibb.co/dmbGHA)
 
 Incorrect:
 
-![](https://ibb.co/n4JcqV)
+![Incorrect](https://ibb.co/n4JcqV)
