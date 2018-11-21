@@ -11,11 +11,11 @@ For the name of the branches:
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;E.g.:
 
-      a) fix_getemailforyahooaccount
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;a) fix_getemailforyahooaccount
 
-      b) fix_logoutforsso
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;b) fix_logoutforsso
 
-      c) fix_loginresponsive
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;c) fix_loginresponsive
 ***
 The format of the name must be as specified in the examples:
 1. Lowercase
